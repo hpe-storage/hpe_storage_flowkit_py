@@ -1,6 +1,6 @@
 Metadata-Version: 2.1
 Name: hpe-storage-flowkit-py
-Version: 0.9.3
+Version: 1.0.2
 Summary: Python client library for interacting with HPE Alletra MP storage arrays.
 Author: Hewlett Packard Enterprise Development LP
 License: Apache-2.0
@@ -10,13 +10,14 @@ Classifier: Intended Audience :: System Administrators
 Classifier: License :: OSI Approved :: Apache Software License
 Classifier: Operating System :: OS Independent
 Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
 Classifier: Programming Language :: Python :: 3.10
 Classifier: Programming Language :: Python :: 3.11
 Classifier: Programming Language :: Python :: 3.12
 Classifier: Programming Language :: Python :: 3.13
 Classifier: Topic :: Software Development :: Libraries :: Python Modules
 Classifier: Topic :: System :: Systems Administration
-Requires-Python: >=3.10
+Requires-Python: >=3.9
 Description-Content-Type: text/markdown
 License-File: LICENSE.txt
 Requires-Dist: paramiko==4.0.0
@@ -53,7 +54,7 @@ The library provides control over  **high-level service clients** (Cinder) for c
 To use this library, your environment must meet the following requirements:
 
 - **HPE Alletra MP OS**: Version **10.5** or later
-- **Python**: Version **3.10** or later
+- **Python**: Version **3.9** or later
 - **Network Access**: HTTPS connectivity to the storage array's management interface
 - **WSAPI Service**: Must be enabled on the storage array
 
