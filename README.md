@@ -29,7 +29,7 @@ The library provides control over  **high-level service clients** (Cinder) for c
 To use this library, your environment must meet the following requirements:
 
 - **HPE Alletra MP OS**: Version **10.5** or later
-- **Python**: Version **3.10** or later
+- **Python**: Version **3.9** or later
 - **Network Access**: HTTPS connectivity to the storage array's management interface
 - **WSAPI Service**: Must be enabled on the storage array
 
